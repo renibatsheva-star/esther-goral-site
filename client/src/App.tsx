@@ -3,8 +3,16 @@ import "./App.css";
 
 const WHATSAPP_NUMBER = "972524509797";
 const DISPLAY_PHONE = "052-450-9797";
+const EMAIL_ADDRESS = "e0524509797@gmail.com";
+
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "שלום אסתר, אשמח לשוחח ולקבל פרטים על התהליך."
+)}`;
+
+const MAILTO_URL = `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent(
+  "פנייה מהאתר – תיאום שיחת היכרות"
+)}&body=${encodeURIComponent(
+  "שלום אסתר,\nאשמח לשוחח ולקבל פרטים על הליווי.\n\nשם:\nטלפון:"
 )}`;
 
 export default function App() {
@@ -179,11 +187,11 @@ export default function App() {
 
         <section id="contact" className="content-section">
           <div className="container">
-            <div className="card-panel">
+            <div className="card-panel contact-card">
               <h2>יצירת קשר</h2>
-              <p>
-                לתיאום שיחת היכרות או לשאלות — אפשר להתקשר או לשלוח הודעה ישירה
-                לוואטסאפ:
+              <p className="contact-subtitle">
+                לתיאום שיחת היכרות או לשאלות — אפשר לשלוח הודעה בוואטסאפ,
+                להתקשר או לפנות במייל:
               </p>
 
               <div className="contact-actions">
@@ -196,8 +204,16 @@ export default function App() {
                   פנייה בוואטסאפ
                 </a>
 
-                <a href={`tel:+${WHATSAPP_NUMBER}`} className="contact-phone" dir="ltr">
+                <a
+                  href={`tel:+${WHATSAPP_NUMBER}`}
+                  className="contact-chip"
+                  dir="ltr"
+                >
                   {DISPLAY_PHONE}
+                </a>
+
+                <a href={MAILTO_URL} className="contact-chip" dir="ltr">
+                  {EMAIL_ADDRESS}
                 </a>
               </div>
             </div>
@@ -206,8 +222,9 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <div className="container">
+        <div className="container footer-inner">
           <p>© אסתר גורל</p>
+          <p className="footer-credit">עיצוב ופיתוח: רננה יוסף</p>
         </div>
       </footer>
     </div>
