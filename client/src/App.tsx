@@ -1,4 +1,4 @@
-import TestimonialsSection from "./component/TestimonialsSection";
+import TestimonialsSection from "./components/TestimonialsSection";
 import "./App.css";
 
 const WHATSAPP_NUMBER = "972524509797";
