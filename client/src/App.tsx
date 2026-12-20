@@ -77,8 +77,8 @@ export default function App() {
               </p>
               <p>
                 הבנתי שטיפול אמיתי חייב לראות את האדם כולו. לכן בחרתי להעמיק את
-                דרכי המקצועיות בעיסוי רפואי ורפלקסולוגיה, ולשלב בין עבודה עם הגוף,
-                הקשבה לרגש והתבוננות בנפש.
+                דרכי המקצועית ולשלב בין עבודה עם הגוף והקשבה לרגש, עם מגוון
+                כלים בפסיכותרפיה.
               </p>
             </div>
           </div>
@@ -91,17 +91,17 @@ export default function App() {
               <article className="pillar-card">
                 <img
                   className="pillar-image"
-                  src="/images/stones.jpg"
-                  alt="אבנים עם מסרים ונר בקליניקה לעבודה עם הגוף"
+                  src="/images/working-with-the-body.jpeg"
+                  alt="עבודה עם הגוף"
                 />
                 <h3>עבודה עם הגוף</h3>
-                <p>עיסוי רפואי ורפלקסולוגיה.</p>
+                <p>עיסוי רפואי ורפלקסולוגיה כבסיס לעבודה עם הגוף.</p>
               </article>
               <article className="pillar-card">
                 <img
                   className="pillar-image"
-                  src="/images/bach-flowers.jpg"
-                  alt="ערכת פרחי באך בקליניקה להקשבה לרגש"
+                  src="/images/listening-to-emotion.jpeg"
+                  alt="הקשבה לרגש"
                 />
                 <h3>הקשבה לרגש</h3>
                 <p>חיבור לקול הפנימי ולביטחון העצמי.</p>
@@ -109,8 +109,8 @@ export default function App() {
               <article className="pillar-card">
                 <img
                   className="pillar-image"
-                  src="/images/calm-detail.jpg"
-                  alt="סלסלת אבנים להתבוננות בנפש ולחיבור לערך האישי"
+                  src="/images/soul-contemplation.jpeg"
+                  alt="התבוננות בנפש"
                 />
                 <h3>התבוננות בנפש</h3>
                 <p>זיהוי הערך האישי מתוך בהירות ולא מתוך פחד.</p>
@@ -132,6 +132,33 @@ export default function App() {
                 אני מלווה נשים במסע החיים – מעבר מחיים של אוטומט לחיים של משמעות
                 ובחירה, ולבניית חיים שיש בהם משמעות, שמחה והגשמה.
               </p>
+            </div>
+
+            <div className="gallery-section">
+              <h3 className="gallery-heading">רגעים בקליניקה</h3>
+              <div className="pillars-grid">
+                <article className="pillar-card">
+                  <img
+                    className="pillar-image"
+                    src="/images/stones.jpg"
+                    alt="אבנים עם מסרים ונר בקליניקה"
+                  />
+                </article>
+                <article className="pillar-card">
+                  <img
+                    className="pillar-image"
+                    src="/images/bach-flowers.jpg"
+                    alt="ערכת פרחי באך בקליניקה"
+                  />
+                </article>
+                <article className="pillar-card">
+                  <img
+                    className="pillar-image"
+                    src="/images/calm-detail.jpg"
+                    alt="פרט אווירתי בקליניקה"
+                  />
+                </article>
+              </div>
             </div>
           </div>
         </section>
@@ -159,9 +186,7 @@ export default function App() {
                   באך, קלפים טיפוליים, 12 הצעדים, עיסוי רפואי ורפלקסולוגיה –
                   בהתאמה אישית לכל אחת.
                 </p>
-                <p>
-                  לחיצה על הכרזה תפתח אותה לצפייה מלאה.
-                </p>
+                <p>לחיצה על הכרזה תפתח אותה לצפייה מלאה.</p>
               </div>
             </div>
           </div>
@@ -190,8 +215,8 @@ export default function App() {
             <div className="card-panel contact-card">
               <h2>יצירת קשר</h2>
               <p className="contact-subtitle">
-                לתיאום שיחת היכרות או לשאלות — אפשר לשלוח הודעה בוואטסאפ,
-                להתקשר או לפנות במייל:
+                המפגשים מתקיימים בקליניקה בהר נוף, ירושלים. לתיאום שיחת היכרות או
+                לשאלות – אפשר לשלוח הודעה בוואטסאפ, להתקשר או לפנות במייל:
               </p>
 
               <div className="contact-actions">

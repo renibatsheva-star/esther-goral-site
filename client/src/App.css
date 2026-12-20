@@ -405,3 +405,21 @@ body {
     align-items: flex-start;
   }
 }
+
+
+.gallery-section {
+  margin-top: 2rem;
+}
+
+.gallery-heading {
+  margin: 0 0 1rem;
+}
+
+.gallery-section .pillar-image {
+  margin-bottom: 0;
+}
+
+.pillar-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
